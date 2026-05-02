@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cassette Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cassette-player">
+        <div class="cassette">
+            <div class="label">
+                <span>MIX TAPE VOL. 1</span>
+            </div>
+            
+            <div class="window">
+                <div class="reel left-reel" id="reelLeft">
+                    <div class="spoke"></div>
+                    <div class="spoke"></div>
+                    <div class="spoke"></div>
+                </div>
+                <div class="tape-path"></div>
+                <div class="reel right-reel" id="reelRight">
+                    <div class="spoke"></div>
+                    <div class="spoke"></div>
+                    <div class="spoke"></div>
+                </div>
+            </div>
+            
+            <div class="screw"></div>
+        </div>
+
+        <audio id="audioPlayer" src="music.mp3"></audio>
+
+        <div class="controls">
+            <button id="playBtn">▶ Play</button>
+            <button id="stopBtn">■ Stop</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
